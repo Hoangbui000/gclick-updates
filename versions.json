@@ -1,5 +1,18 @@
 [
   {
+    "version": "0.5.2",
+    "buildNumber": 8,
+    "releaseDate": "2026-12-26",
+    "releaseNotes": [
+      "Kéo điểm trực tiếp trên màn hình. Danh sách bước và cửa sổ chỉnh thao tác đã ẩn tọa độ X, Y.",
+      "Chọn Vuốt → Thẳng để kéo hai đầu A và B. Chọn Cong để có thêm điểm M màu vàng. Kéo M để xem và chỉnh đường cong ngay trên màn hình.",
+      "Giữ nguyên đường vuốt và nhịp của bản ghi cũ khi mở lại. Chọn Thẳng rồi nhấn Áp dụng để bỏ đường cong."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.5.2/GClick-v0.5.2.apk",
+    "fileSize": "6.4 MB",
+    "sha256": "6872c9f15c89c0fb4da38ffcc5aa2833fe834ae9e7944af8194252a48ac853bd"
+  },
+  {
     "version": "0.5.1",
     "buildNumber": 7,
     "releaseDate": "2026-12-26",

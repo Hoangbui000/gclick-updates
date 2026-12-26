@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.5.6",
+    "buildNumber": 12,
+    "releaseDate": "2026-12-26",
+    "releaseNotes": [
+      "Cập nhật SDK đích lên Android 17 (API 37) và AndroidX Core KTX lên 1.20.0. GClick vẫn hỗ trợ Android 7.0 trở lên.",
+      "Giữ đúng gốc tọa độ màn hình khi đặt điểm trên thanh nổi, kể cả khi ngôn ngữ hiển thị viết từ phải sang trái. Bổ sung hàm tạo cho lớp vẽ đường vuốt trong công cụ bố cục."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.5.6/GClick-v0.5.6.apk",
+    "fileSize": "6.7 MB",
+    "sha256": "82de379e6b20427157c7032c08ca3cd307a503acd202831c79907899ddda3993"
+  },
+  {
     "version": "0.5.5",
     "buildNumber": 11,
     "releaseDate": "2026-12-26",

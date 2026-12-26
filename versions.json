@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.5.4",
+    "buildNumber": 10,
+    "releaseDate": "2026-12-26",
+    "releaseNotes": [
+      "Giảm sai số khi nhấc ngón tại điểm B của đường vuốt cong trên Android 11 trở lên. Giữ nguyên vị trí A, B và các điểm uốn đã lưu.",
+      "Khi vuốt cong bằng một ngón, GClick căn đoạn cuối theo tần số quét và giảm tốc ở pixel cuối trước khi nhấc ngón. Thời lượng thực tế có thể dài hơn thiết lập do thời gian Android nối hai đoạn."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.5.4/GClick-v0.5.4.apk",
+    "fileSize": "6.5 MB",
+    "sha256": "2881b9ba6cbf675a17e30cc2b8ed5b1e27a07188da9cc53951f55eb45b603f27"
+  },
+  {
     "version": "0.5.3",
     "buildNumber": 9,
     "releaseDate": "2026-12-26",

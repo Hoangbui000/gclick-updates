@@ -1,5 +1,20 @@
 [
   {
+    "version": "0.5.0",
+    "buildNumber": 6,
+    "releaseDate": "2026-12-26",
+    "releaseNotes": [
+      "Ghi chạm, giữ và vuốt một ngón. Xem, sửa đường vuốt tự do và phát lại từng bước hoặc cả vòng.",
+      "Ghép các cấu hình đã lưu thành chuỗi tối đa 150 bước. Chọn nhiều bước, sao chép, dán, hoàn tác và làm lại.",
+      "Liên kết ứng dụng đích và tạm dừng khi chuyển ứng dụng. Tùy chọn phím giảm âm lượng để tạm dừng hoặc tiếp tục, phím tăng để dừng.",
+      "Thanh nổi có chế độ siêu nhỏ, hút cạnh và ẩn điểm. Thêm lịch sử, đo CPS trong 5 giây, nhịp thử nghiệm từ 30 ms và hướng dẫn Redmi.",
+      "Kiểm tra cập nhật nền theo chu kỳ 1–30 ngày, thông báo bản mới, tải có thể hủy và xác minh APK trước khi cài."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.5.0/GClick-v0.5.0.apk",
+    "fileSize": "6.4 MB",
+    "sha256": "e74e7da1f5a7bf8e0c13a91c1ed409fa88fe90cb0357acc2ae9bda6b509e3c4a"
+  },
+  {
     "version": "0.4.0",
     "buildNumber": 5,
     "releaseDate": "2026-12-26",

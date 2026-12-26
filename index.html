@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GClick – Tải và cập nhật Android</title>
+  <link rel="icon" href="logo.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <img src="logo.svg" width="48" height="48" alt="">
+    <div><strong>GClick</strong><span>Tải và cập nhật</span></div>
+    <a class="button" href="#huong-dan">Hướng dẫn <span aria-hidden="true">↓</span></a>
+  </header>
+  <main>
+    <section class="release">
+      <svg class="targets" viewBox="0 0 308 232" aria-hidden="true">
+        <defs>
+          <pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse">
+            <circle cx="8" cy="8" r="1.15" fill="#92e6b7" opacity=".22"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#grid)"/>
+        <g stroke="#c5fa70" stroke-width="2" fill="#18473b">
+          <path d="M48 150 143 62 234 131" stroke-dasharray="5 6" fill="none"/>
+          <circle cx="48" cy="150" r="22"/><circle cx="143" cy="62" r="22"/>
+          <circle cx="234" cy="131" r="46" opacity=".18"/><circle cx="234" cy="131" r="33" opacity=".4"/>
+          <circle cx="234" cy="131" r="22" fill="#c5fa70"/>
+        </g>
+        <g font-size="20" font-weight="700" fill="#eaffd9" text-anchor="middle">
+          <text x="48" y="157">1</text><text x="143" y="69">2</text><text x="234" y="138" fill="#092c23">3</text>
+        </g>
+        <path d="M244 143l44 16-18 6 15 17-8 7-14-16-6 18Z" fill="white" stroke="#102c24" stroke-width="3" stroke-linejoin="round"/>
+      </svg>
+      <div class="meta"><span id="latest">Android 7.0+</span><span id="date"></span><span id="size"></span></div>
+      <h1>GClick <span id="version"></span></h1>
+      <p>Chạm tự động tại một hoặc nhiều điểm trên Android. Chọn thứ tự, nhịp chạm và thời điểm dừng ngay trên điện thoại.</p>
+      <details hidden>
+        <summary>Có gì mới?</summary>
+        <ul id="notes"></ul>
+        <p class="hash">SHA-256 <code id="hash"></code></p>
+      </details>
+      <div class="actions">
+        <a id="download" class="button primary" href="https://github.com/Hoangbui000/gclick-updates/releases/latest">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+          <span>Tải Android</span>
+        </a>
+        <a class="button" href="gclick://update">Mở GClick để cập nhật ↗</a>
+        <button id="copy" class="button" type="button">Sao chép link OTA</button>
+      </div>
+      <p class="hint" role="status" id="status">Đã cài GClick? Nhấn biểu tượng cập nhật cạnh dấu hỏi trong ứng dụng.</p>
+    </section>
+    <section id="huong-dan">
+      <h2>Hướng dẫn cài đặt và cập nhật</h2>
+      <ol>
+        <li><div><h3>Cài lần đầu</h3>Tải APK, mở tệp đã tải và chọn <b>Cài đặt</b>. Kiểm tra tên ứng dụng là GClick.</div></li>
+        <li><div><h3>Bật Trợ năng</h3>Mở GClick, chọn <b>Bật Trợ năng</b> rồi chọn GClick. Dịch vụ dùng để hiển thị thanh nổi và chạm tại các vị trí bạn đặt.</div></li>
+        <li><div><h3>Đặt điểm chạm</h3>Chọn chế độ và mở thanh điều khiển. Kéo các điểm, nhấn ▶ để chạy hoặc ■ để dừng. Mỗi vòng chạm từng điểm một lần.</div></li>
+        <li><div><h3>Cập nhật phiên bản</h3>Trong GClick, chọn <b>Kiểm tra cập nhật</b> rồi <b>Tải bản mới</b>. Sau khi xác minh tệp, nhấn <b>Cài đặt</b> và xác nhận trên Android.</div></li>
+      </ol>
+    </section>
+  </main>
+</body>
+</html>

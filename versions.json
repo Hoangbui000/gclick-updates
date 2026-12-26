@@ -1,0 +1,16 @@
+[
+  {
+    "version": "0.1.0",
+    "buildNumber": 1,
+    "releaseDate": "2026-12-26",
+    "releaseNotes": [
+      "Chạm tự động một điểm hoặc nhiều điểm lần lượt và đồng thời.",
+      "Kéo để đặt vị trí, thêm và xóa điểm trên thanh điều khiển nổi.",
+      "Dừng thủ công, hẹn giờ hoặc đặt số vòng.",
+      "Kiểm tra và tải bản cập nhật ngay trong GClick."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.1.0/GClick-v0.1.0.apk",
+    "fileSize": "6.3 MB",
+    "sha256": "34dc3718289a94a027477f28211076fd19c5eb2a76ec40086a5edbbc07995cdd"
+  }
+]

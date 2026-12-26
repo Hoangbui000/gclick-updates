@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.3.0",
+    "buildNumber": 4,
+    "releaseDate": "2026-12-26",
+    "releaseNotes": [
+      "Logo GClick mới trên Android và trang cập nhật.",
+      "Tạm dừng và tiếp tục đúng bước. Theo dõi vòng, lượt và thời gian trên thanh nổi.",
+      "Chỉnh điểm và hai đầu đường vuốt đến từng pixel, kể cả sát mép. Khóa vị trí để tránh kéo nhầm.",
+      "Đổi cấu hình ngay trên thanh nổi. Chỉnh riêng kích thước và độ hiển thị của điểm và thanh."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.3.0/GClick-v0.3.0.apk",
+    "fileSize": "6.3 MB",
+    "sha256": "51f4014af915c20359e6418845e148e2dbdd8cd077bd382fb591944a2b01e769"
+  },
+  {
     "version": "0.2.0",
     "buildNumber": 2,
     "releaseDate": "2026-12-26",

@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.6.0",
+    "buildNumber": 13,
+    "releaseDate": "2026-12-27",
+    "releaseNotes": [
+      "Vuốt cong theo cung hoặc chữ S, đảo chiều, xóa từng điểm uốn, di chuyển cả đường và đổi nhịp. Phòng đo mới hiển thị đường thực tế và xuất CSV.",
+      "Nâng cấp thanh nổi, nhịp chạy, vùng chạm, ghi và chỉnh sửa theo nhóm. Mô phỏng kịch bản trước khi chạm thật.",
+      "Quản lý thư mục, nhãn, thùng rác và phiên bản cũ. Thêm giao diện tối, thống kê, lịch tuần qua thông báo và đồng bộ tệp mã hóa qua trình chọn tệp Android.",
+      "Đọc cấu hình cũ. Cần GClick 0.6.0 trở lên để nhập tệp có vùng chạm, nhóm đặt tên, thư mục hoặc nhãn."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.6.0/GClick-v0.6.0.apk",
+    "fileSize": "6.8 MB",
+    "sha256": "dcb7d7d418e641066b0eb7b3e607788cabb61cdfc68c2d7f9b22d01a6dde5f9c"
+  },
+  {
     "version": "0.5.6",
     "buildNumber": 12,
     "releaseDate": "2026-12-26",

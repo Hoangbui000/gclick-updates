@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.5.5",
+    "buildNumber": 11,
+    "releaseDate": "2026-12-26",
+    "releaseNotes": [
+      "Sửa lỗi khi chuyển cấu hình cũ sang dừng theo số vòng. Chặn cấu hình vượt 10 điểm đồng thời và dữ liệu sai kiểu có thể làm bật nhầm bước.",
+      "Sửa lỗi đọc lại bản ghi, nhân bản tên dài và thêm hoặc dán đoạn lặp vào cấu hình cũ.",
+      "Giữ đúng thứ tự khi tạo vòng lặp con, cảnh báo khi chọn đoạn chồng chéo và giữ nhóm các ngón còn lại khi xóa ngón giữa.",
+      "Giữ điểm sát mép khi đổi kích thước màn hình. Giới hạn bản ghi vuốt cong ở 13 đoạn, tính cả đoạn cuối tới B."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.5.5/GClick-v0.5.5.apk",
+    "fileSize": "6.5 MB",
+    "sha256": "e190b6406eaeb456ae9b639acc17f2cbb54746a9e4f4ee74db5451d276c63cfb"
+  },
+  {
     "version": "0.5.4",
     "buildNumber": 10,
     "releaseDate": "2026-12-26",

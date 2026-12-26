@@ -1,5 +1,20 @@
 [
   {
+    "version": "0.5.1",
+    "buildNumber": 7,
+    "releaseDate": "2026-12-26",
+    "releaseNotes": [
+      "Ghi nhiều ngón cùng lúc, lưu tối đa 1.024 điểm giữa cho mỗi đường vuốt và chỉnh tốc độ kịch bản từ 50% đến 200%. Android 8 trở lên hỗ trợ thay đổi tốc độ dọc đường vuốt.",
+      "Chọn nhiều bước liền nhau để lặp đoạn hoặc lặp từng phần khi ghép. Mỗi đoạn lặp 2–99 lần, tối đa hai cấp.",
+      "Tạm dừng khi xoay máy, chỉnh vị trí trước khi tiếp tục và lưu bố cục riêng cho từng hướng.",
+      "Đọc tệp .gclick cũ, xuất phiên bản 2 giữ đủ nhịp vuốt, nhóm lặp và bố cục. Máy nhận cần GClick 0.5.1 trở lên.",
+      "Giảm số lần vẽ tiến độ và dùng lại cử chỉ đơn giản để giảm tải khi chạm liên tục."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.5.1/GClick-v0.5.1.apk",
+    "fileSize": "6.5 MB",
+    "sha256": "3dec7dbfed451050de64e240b44b00b4bb794e78147d4002067dadd333e70e3f"
+  },
+  {
     "version": "0.5.0",
     "buildNumber": 6,
     "releaseDate": "2026-12-26",

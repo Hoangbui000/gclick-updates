@@ -1,5 +1,18 @@
 [
   {
+    "version": "0.5.3",
+    "buildNumber": 9,
+    "releaseDate": "2026-12-26",
+    "releaseNotes": [
+      "Trong Vuốt → Cong, GClick hiện một chấm trắng nhỏ giữa A và B. Kéo chấm rồi thả tay để thêm chấm ở hai bên.",
+      "Kéo tiếp các chấm trắng để tạo nhiều đoạn cong trên cùng một đường vuốt. Chấm vàng cho phép chỉnh điểm đã đặt. Mỗi đường có tối đa 16 điểm uốn.",
+      "Giữ đường vuốt và nhịp của bản ghi cũ khi mở lại. Cấu hình mới lưu cả vị trí các chấm đã chỉnh."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.5.3/GClick-v0.5.3.apk",
+    "fileSize": "6.4 MB",
+    "sha256": "b8a418b057ddd31b60c2ccac96cd188db0c287e43f6686bbd5033a861469f1d4"
+  },
+  {
     "version": "0.5.2",
     "buildNumber": 8,
     "releaseDate": "2026-12-26",

@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.4.0",
+    "buildNumber": 5,
+    "releaseDate": "2026-12-26",
+    "releaseNotes": [
+      "Kịch bản nâng cao với lặp riêng, bước chờ và nhóm chạm đồng thời.",
+      "Chạy thử từng bước hoặc một vòng. Đánh dấu điểm sắp chạm và thống kê kết quả.",
+      "Hẹn bắt đầu, chọn hướng và thu gọn thanh nổi, nhớ vị trí.",
+      "Tìm kiếm, yêu thích, khôi phục bản nháp và chia sẻ tệp .gclick."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.4.0/GClick-v0.4.0.apk",
+    "fileSize": "6.4 MB",
+    "sha256": "0ea91eb10ed53b12839208621d12bcf7dffef7742214a3aaca6856e2136c6400"
+  },
+  {
     "version": "0.3.0",
     "buildNumber": 4,
     "releaseDate": "2026-12-26",

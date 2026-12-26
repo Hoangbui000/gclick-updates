@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.2.0",
+    "buildNumber": 2,
+    "releaseDate": "2026-12-26",
+    "releaseNotes": [
+      "Chạm vào từng điểm để chọn chạm, nhấn giữ hoặc vuốt từ A đến B.",
+      "Đặt nhịp riêng cho từng điểm khi chạy lần lượt.",
+      "Lưu cấu hình theo tên và mở lại từ thư mục Đã lưu. Vị trí tự điều chỉnh theo kích thước màn hình.",
+      "Thu gọn thanh nổi, vẫn dùng được nút chạy và dừng."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.2.0/GClick-v0.2.0.apk",
+    "fileSize": "6.3 MB",
+    "sha256": "aeaba31f379146906a3ba0a804bc758a27856e34556ebbd1b73393829446755a"
+  },
+  {
     "version": "0.1.0",
     "buildNumber": 1,
     "releaseDate": "2026-12-26",

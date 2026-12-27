@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.8.0",
+    "buildNumber": 16,
+    "releaseDate": "2026-12-28",
+    "releaseNotes": [
+      "Đặt khoảng chạm thử nghiệm từ 1 ms. Đo tốc độ thực nhận và xem nhịp gợi ý theo thiết bị.",
+      "Cải thiện vuốt cong và điểm nhấc tay B. Phòng đo ghi riêng lỗi chạm, lệnh bị hủy và thời gian phản hồi.",
+      "Ghi nhanh, ghi nối hoặc thay đoạn đã chọn. Chọn nhiều bước, cắt đoạn, chạy thử và ghép danh sách phát với tốc độ riêng.",
+      "Thêm nút vuốt, hoàn tác, về GClick trên thanh nổi. Xem tiến độ và mở lại các phiên bị ngắt ở trạng thái tạm dừng.",
+      "Đồng bộ qua tệp sao lưu, xem xung đột và lịch sử. Mỗi tiện ích có thể dùng một cấu hình riêng.",
+      "Đổi tiếng Việt hoặc tiếng Anh ngay trong ứng dụng. Xem trước giao diện, thực hành bốn thao tác và chia sẻ ảnh thống kê hoặc báo lỗi khi cần."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.8.0/GClick-v0.8.0.apk",
+    "fileSize": "7.2 MB",
+    "sha256": "922ba026eaf7ca0baf73f0c9c3c125f9e198b38f3a9ab604021ab2e8ce50beab"
+  },
+  {
     "version": "0.7.0",
     "buildNumber": 15,
     "releaseDate": "2026-12-27",

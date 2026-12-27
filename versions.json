@@ -1,5 +1,21 @@
 [
   {
+    "version": "0.7.0",
+    "buildNumber": 15,
+    "releaseDate": "2026-12-27",
+    "releaseNotes": [
+      "Ghi nhanh bằng nút đỏ trên thanh nổi. Bấm Dừng để tạo kịch bản rồi nhấn Chạy. Ghi nhanh chặn chạm vào ứng dụng dưới trong lúc ghi.",
+      "Nhịp chạm từ 10 ms tùy thiết bị. Đo số chạm thực nhận trong 5, 10, 30 hoặc 60 giây với biểu đồ từng giây.",
+      "Điều chỉnh tốc độ quanh điểm uốn theo màn hình. Đặt điểm sát cạnh, góc hoặc tạo kịch bản cuộn bốn hướng.",
+      "Thêm thanh tiến trình riêng, bốn bộ màu và hướng dẫn chẩn đoán theo hãng. Ghim cấu hình bằng tiện ích hoặc lối tắt.",
+      "Kéo thả nhóm trên dòng thời gian. Mở lại phiên bị ngắt ở trạng thái tạm dừng để kiểm tra trước khi tiếp tục.",
+      "Chia sẻ bằng mã hoặc ảnh QR. So sánh bản trên máy và bản sao mã hóa trước khi hợp nhất qua trình chọn tệp, bao gồm Google Drive."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.7.0/GClick-v0.7.0.apk",
+    "fileSize": "7.1 MB",
+    "sha256": "4ed880821cbd9a30c59d424d902ac6c2d7fcd9c04e15510a3e6646d151f1b49c"
+  },
+  {
     "version": "0.6.1",
     "buildNumber": 14,
     "releaseDate": "2026-12-27",

@@ -1,5 +1,19 @@
 [
   {
+    "version": "0.6.1",
+    "buildNumber": 14,
+    "releaseDate": "2026-12-27",
+    "releaseNotes": [
+      "Đồng bộ các cấu hình trùng tên giữa nhiều máy mà không tạo thêm bản sao sau mỗi lượt. Nếu tệp bị ghi dở, hãy đồng bộ lại trên chính máy đã ghi để thử khôi phục.",
+      "Giữ nguyên nhóm chạm đồng thời và vòng lặp khi chèn, dán hoặc di chuyển bước. Tốc độ đoạn áp dụng cả với nhịp chung và khoảng nhịp tùy chỉnh.",
+      "Giữ đúng thời gian chờ sau khi thay đổi vị trí chạm. Hẹn giờ tính cả khoảng thời lượng nhấn giữ và độ trễ của từng ngón.",
+      "Điều chỉnh cách phát vuốt cong nhanh để bám đường tốt hơn. Phân biệt cửa sổ GClick với hộp thoại thanh nổi khi theo dõi ứng dụng đích."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.6.1/GClick-v0.6.1.apk",
+    "fileSize": "6.8 MB",
+    "sha256": "ed3aa0bd4754e58dfcd25c642324e8b5ed8aa97baa67a10a77aa6767051dbabd"
+  },
+  {
     "version": "0.6.0",
     "buildNumber": 13,
     "releaseDate": "2026-12-27",

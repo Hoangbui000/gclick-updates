@@ -1,9 +1,9 @@
 {
-  "version": "0.5.4",
+  "version": "0.5.5",
   "releaseDate": "2026-12-28",
-  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.4/GClick-Desktop-0.5.4-Setup-x64.exe",
-  "sha256": "e63f50786f2c04398892869a2b57ce018101440534abdc6f6e5ccd26709d22ac",
-  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.4/GClick-Desktop-0.5.4-Portable-x64.zip",
-  "portableSha256": "1d780e600df62dce81c3579edf31f2c1cdb011341d0139b13524971370df3607",
-  "notes": "Bật hoặc tắt mắt trên thanh nổi vẫn giữ tiêu điểm ở ứng dụng đích. Khi chỉnh riêng một đường kéo, hai đầu A và B giữ đúng số thứ tự của bước trong kịch bản."
+  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.5/GClick-Desktop-0.5.5-Setup-x64.exe",
+  "sha256": "0cc2d3e71f83165749242642850468560bfde6c8dee3973d165eddb7bc3e7de0",
+  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.5/GClick-Desktop-0.5.5-Portable-x64.zip",
+  "portableSha256": "1bc68b77a911a8ecd39deca602195f231d6c87b73e147643bf9d9a2b69ed5861",
+  "notes": "Bấm đồng hồ cát cạnh nút Dừng để chỉnh tổng thời lượng bằng giờ, phút và giây. GClick tự tạm dừng, giữ tiến độ và chờ bạn bấm Tiếp tục. Màn hình chính và giới hạn kết hợp cũng có ba ô nhập thời gian."
 }

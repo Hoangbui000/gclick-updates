@@ -1,9 +1,9 @@
 {
-  "version": "0.5.6",
+  "version": "0.5.7",
   "releaseDate": "2026-12-28",
-  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.6/GClick-Desktop-0.5.6-Setup-x64.exe",
-  "sha256": "b857b0904a09c57b2a2e3f93463f32cff1cf965a683913d7fa676d5951992524",
-  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.6/GClick-Desktop-0.5.6-Portable-x64.zip",
-  "portableSha256": "2b79e69e7eaee4528249e3e0c4ff04b909c813d04776c1dd897e6b6d15351196",
-  "notes": "Xem thời gian còn lại ngay cạnh đồng hồ cát trên thanh nổi, kể cả khi thu gọn hoặc ẩn thống kê. Đồng hồ cập nhật sau khi sửa hẹn giờ. Dấu ~ cho biết thời gian ước tính theo số vòng."
+  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.7/GClick-Desktop-0.5.7-Setup-x64.exe",
+  "sha256": "41e5c277ea9003f2c79589537bd9270f9e89bd4d0efb1fb2d146f7c7e2099115",
+  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.7/GClick-Desktop-0.5.7-Portable-x64.zip",
+  "portableSha256": "627cefc64635a6b9d3cc20071268ff090c811a8d86ece47b8fa9d2fe301626c6",
+  "notes": "Khi Click nền, chọn Ẩn vào khay trên cửa sổ chính hoặc thanh nổi để tiếp tục chạy mà không hiển thị giao diện. Nhấp phải biểu tượng GClick để điều khiển phiên, nhấp đúp để mở lại. Giữ cửa sổ đích mở và không thu nhỏ. Sửa trạng thái phiên cũ khi bắt đầu chạy lại."
 }

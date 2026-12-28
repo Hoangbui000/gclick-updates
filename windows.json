@@ -1,9 +1,9 @@
 {
-  "version": "0.5.3",
+  "version": "0.5.4",
   "releaseDate": "2026-12-28",
-  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.3/GClick-Desktop-0.5.3-Setup-x64.exe",
-  "sha256": "f440069d49effc531700eb18db25ef5ea5c2efcd06852cba14e6904c31b3d348",
-  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.3/GClick-Desktop-0.5.3-Portable-x64.zip",
-  "portableSha256": "90bc080228ac81cadcf08a629a9e8450467c2cb2850b2f35c114e500f44ff58d",
-  "notes": "Xem kịch bản trong Thư viện và tệp JSON đã lưu hoặc mở ngay trên màn hình đầu. Bật mắt trên thanh nổi, bấm số hoặc đầu A/B để chỉnh đúng mục tiêu. Khi chạy hoặc khóa điểm, chuột vẫn đi xuyên qua các số."
+  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.4/GClick-Desktop-0.5.4-Setup-x64.exe",
+  "sha256": "e63f50786f2c04398892869a2b57ce018101440534abdc6f6e5ccd26709d22ac",
+  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.4/GClick-Desktop-0.5.4-Portable-x64.zip",
+  "portableSha256": "1d780e600df62dce81c3579edf31f2c1cdb011341d0139b13524971370df3607",
+  "notes": "Bật hoặc tắt mắt trên thanh nổi vẫn giữ tiêu điểm ở ứng dụng đích. Khi chỉnh riêng một đường kéo, hai đầu A và B giữ đúng số thứ tự của bước trong kịch bản."
 }

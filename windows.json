@@ -1,9 +1,9 @@
 {
-  "version": "0.4.1",
+  "version": "0.5.0",
   "releaseDate": "2026-12-28",
-  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.4.1/GClick-Desktop-0.4.1-Setup-x64.exe",
-  "sha256": "45a09ba5ea9cec8cf4c11229f53dcec56913851bb5b02445722e080b7ad47c6c",
-  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.4.1/GClick-Desktop-0.4.1-Portable-x64.zip",
-  "portableSha256": "b1b8e0bb815c21452ee57714752101f291d5e020ff5083169767575e272af84e",
-  "notes": "Từ 0.4.1, GClick chọn đúng gói cập nhật cho Portable và Setup, kiểm tra SHA-256 trước khi lưu. Nếu đang dùng Portable 0.4.0 hoặc cũ hơn, hãy tải ZIP tại https://hoangbui000.github.io/gclick-updates/#windows để giữ chế độ Portable."
+  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.0/GClick-Desktop-0.5.0-Setup-x64.exe",
+  "sha256": "4408743a326a2d837c2ee9a37aa1a1164d11676cf8b74e3ca446ec1e3077a325",
+  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.0/GClick-Desktop-0.5.0-Portable-x64.zip",
+  "portableSha256": "3bab2a8fc5ecf5259d2355338f820742eb63d115ddabf78224bfc677fbff2281",
+  "notes": "Chọn Chuột trực tiếp, Click nền hoặc Cảm ứng ảo trong Chế độ, đích và lịch. Click nền bám cửa sổ đang mở và không di chuyển con trỏ. Hãy kiểm tra tương thích rồi thử một vòng vì một số ứng dụng bỏ qua thông điệp chuột. Đã sửa lỗi lưu kiểm tra cập nhật lần đầu."
 }

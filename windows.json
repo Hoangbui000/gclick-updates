@@ -1,10 +1,10 @@
 {
-  "version": "0.6.1",
+  "version": "0.7.0",
   "releaseDate": "2026-12-28",
-  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.6.1/GClick-Desktop-0.6.1-Setup-x64.exe",
-  "sha256": "451b9e6a235978aa95af51c8842e2c31071dfca4ebbee533e81c6cd82a919a90",
-  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.6.1/GClick-Desktop-0.6.1-Portable-x64.zip",
-  "portableSha256": "138112fee1325f9f0f1214c1e17ffd8fa89bf8234418228f90f7840e8e7e2e07",
-  "notes": "Dùng biến và bộ đếm qua nhiều vòng, kết hợp hai điều kiện bằng AND hoặc OR, thử lại khi hết giờ và gọi kịch bản con trong Thư viện.",
-  "signature": "cPLyPvbpGFR90mfdgiAdaw2roXXdiLGkeRr2Lo0LuVmb0w+8+vcOBCX1PA9c+9EBFpC6YIu+HntRMuORyaXNtw=="
+  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.7.0/GClick-Desktop-0.7.0-Setup-x64.exe",
+  "sha256": "34bd677ec43c42ee8bde0c61b5185b5ea2db1322a76a5c0781fef02e29752d0e",
+  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.7.0/GClick-Desktop-0.7.0-Portable-x64.zip",
+  "portableSha256": "3f4a491e18f474409ff4a348d65c5d31fa8a345575307fb34a5e7fcf1d28fc93",
+  "notes": "Thêm OCR tại máy, dò nút Windows theo tên và chờ cửa sổ xuất hiện hoặc biến mất. Giữ chuột tự do với chế độ Tự động.",
+  "signature": "iZt/rbTUxa36dEfEvApbdi2zzastTTpIOMkU7GhSZsng3qXPg0LsKGzMSMM2FoZeTOYl78es9hSQmq4KvinD0g=="
 }

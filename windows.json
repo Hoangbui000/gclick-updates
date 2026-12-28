@@ -1,10 +1,10 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.1",
   "releaseDate": "2026-12-28",
-  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.6.0/GClick-Desktop-0.6.0-Setup-x64.exe",
-  "sha256": "37ae0b08d13b17f03c1b483da1bb6bb17703adc27f0af81064672b5326c78d87",
-  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.6.0/GClick-Desktop-0.6.0-Portable-x64.zip",
-  "portableSha256": "6e3a37eae70048253cb8dca8798fac4ca00507f23454a9129f0cd6a22c7b91b0",
-  "notes": "Chạy nhiều kịch bản click nền trên các cửa sổ riêng, gán phím theo kịch bản, dừng tất cả và xem lịch sử từng bước.",
-  "signature": "12d9xGv1OIrkzWCSpUFJZCuY4sH52dL+PpwJHDUSknfVO7kT+ySuqwsCqeoWf5jRuLFAqU1ofNyMW9JpBroBcw=="
+  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.6.1/GClick-Desktop-0.6.1-Setup-x64.exe",
+  "sha256": "451b9e6a235978aa95af51c8842e2c31071dfca4ebbee533e81c6cd82a919a90",
+  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.6.1/GClick-Desktop-0.6.1-Portable-x64.zip",
+  "portableSha256": "138112fee1325f9f0f1214c1e17ffd8fa89bf8234418228f90f7840e8e7e2e07",
+  "notes": "Dùng biến và bộ đếm qua nhiều vòng, kết hợp hai điều kiện bằng AND hoặc OR, thử lại khi hết giờ và gọi kịch bản con trong Thư viện.",
+  "signature": "cPLyPvbpGFR90mfdgiAdaw2roXXdiLGkeRr2Lo0LuVmb0w+8+vcOBCX1PA9c+9EBFpC6YIu+HntRMuORyaXNtw=="
 }

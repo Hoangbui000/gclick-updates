@@ -1,0 +1,9 @@
+{
+  "version": "0.4.1",
+  "releaseDate": "2026-12-28",
+  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.4.1/GClick-Desktop-0.4.1-Setup-x64.exe",
+  "sha256": "45a09ba5ea9cec8cf4c11229f53dcec56913851bb5b02445722e080b7ad47c6c",
+  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.4.1/GClick-Desktop-0.4.1-Portable-x64.zip",
+  "portableSha256": "b1b8e0bb815c21452ee57714752101f291d5e020ff5083169767575e272af84e",
+  "notes": "Từ 0.4.1, GClick chọn đúng gói cập nhật cho Portable và Setup, kiểm tra SHA-256 trước khi lưu. Nếu đang dùng Portable 0.4.0 hoặc cũ hơn, hãy tải ZIP tại https://hoangbui000.github.io/gclick-updates/#windows để giữ chế độ Portable."
+}

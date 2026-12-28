@@ -1,5 +1,20 @@
 [
   {
+    "version": "0.9.0",
+    "buildNumber": 17,
+    "releaseDate": "2026-12-28",
+    "releaseNotes": [
+      "Thêm điều kiện ảnh hoặc màu từ Android 11. Chạm lấy màu, kéo chọn mẫu, chờ xuất hiện hoặc biến mất rồi thực hiện thao tác. Mẫu được xử lý trên thiết bị và đi kèm cấu hình khi chia sẻ.",
+      "Kết hợp số vòng, thời lượng và giờ kết thúc. Dừng theo giới hạn đến trước. Chỉnh nhịp và thời lượng lúc tạm dừng, tiếp tục đúng bước.",
+      "Thanh tối giản có nút tạm dừng. Đặt điểm sát mép bằng hai đầu thanh, hỗ trợ kịch bản tới 1.000 bước.",
+      "Thêm xem trước đồng bộ tệp mã hóa, xử lý xung đột, giữ liên kết lịch, tiện ích và lối tắt khi đổi tên cấu hình.",
+      "Xem độ trễ P95 và P99 trong thống kê và báo cáo JSON. Định dạng v4 dùng cho các cấu hình có tính năng mới."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.9.0/GClick-v0.9.0.apk",
+    "fileSize": "7.2 MB",
+    "sha256": "8d36fa82cd9b106b2278716e544c4f6f000cff6684f43bd5830166df29b20bef"
+  },
+  {
     "version": "0.8.0",
     "buildNumber": 16,
     "releaseDate": "2026-12-28",

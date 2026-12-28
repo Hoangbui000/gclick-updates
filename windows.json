@@ -1,9 +1,9 @@
 {
-  "version": "0.5.2",
+  "version": "0.5.3",
   "releaseDate": "2026-12-28",
-  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.2/GClick-Desktop-0.5.2-Setup-x64.exe",
-  "sha256": "e409a8d582a27fadfc8e6a2ac5e9781b7682ee9a01ded911062c82e6c2e7cfa6",
-  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.2/GClick-Desktop-0.5.2-Portable-x64.zip",
-  "portableSha256": "33ab78e1887aaaf021b64989a2f421b94ac9b15037076f58a78ab47b11e3b605",
-  "notes": "Sửa thời lượng từng click ngay trên dòng hoặc dùng nút đồng hồ trên thanh nổi để đặt thời lượng và nhịp từng điểm. Bật nút mắt để giữ số điểm và đường kéo khi làm việc, không chặn chuột. Hỗ trợ theo dõi cửa sổ đích khi di chuyển hoặc đổi kích thước."
+  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.3/GClick-Desktop-0.5.3-Setup-x64.exe",
+  "sha256": "f440069d49effc531700eb18db25ef5ea5c2efcd06852cba14e6904c31b3d348",
+  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.3/GClick-Desktop-0.5.3-Portable-x64.zip",
+  "portableSha256": "90bc080228ac81cadcf08a629a9e8450467c2cb2850b2f35c114e500f44ff58d",
+  "notes": "Xem kịch bản trong Thư viện và tệp JSON đã lưu hoặc mở ngay trên màn hình đầu. Bật mắt trên thanh nổi, bấm số hoặc đầu A/B để chỉnh đúng mục tiêu. Khi chạy hoặc khóa điểm, chuột vẫn đi xuyên qua các số."
 }

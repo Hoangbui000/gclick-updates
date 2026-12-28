@@ -1,9 +1,9 @@
 {
-  "version": "0.5.1",
+  "version": "0.5.2",
   "releaseDate": "2026-12-28",
-  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.1/GClick-Desktop-0.5.1-Setup-x64.exe",
-  "sha256": "4692e9308fb72be485db332e0b459ee528f3f222c313c9163a483dc374240fbf",
-  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.1/GClick-Desktop-0.5.1-Portable-x64.zip",
-  "portableSha256": "ba097997141f64bae75bef2da9851da8437e2524e166cbe935b7185d6ec8dc30",
-  "notes": "Setup cho chọn hoặc duyệt thư mục khi cài mới, hiển thị dung lượng cần và còn trống, nhận diện vị trí cũ khi nâng cấp. Chọn khởi động cùng Windows, kiểm tra cập nhật nền mỗi 12 giờ khi ứng dụng mở và mở GClick sau khi cài. Bản Portable vẫn chạy từ thư mục giải nén."
+  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.2/GClick-Desktop-0.5.2-Setup-x64.exe",
+  "sha256": "e409a8d582a27fadfc8e6a2ac5e9781b7682ee9a01ded911062c82e6c2e7cfa6",
+  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.2/GClick-Desktop-0.5.2-Portable-x64.zip",
+  "portableSha256": "33ab78e1887aaaf021b64989a2f421b94ac9b15037076f58a78ab47b11e3b605",
+  "notes": "Sửa thời lượng từng click ngay trên dòng hoặc dùng nút đồng hồ trên thanh nổi để đặt thời lượng và nhịp từng điểm. Bật nút mắt để giữ số điểm và đường kéo khi làm việc, không chặn chuột. Hỗ trợ theo dõi cửa sổ đích khi di chuyển hoặc đổi kích thước."
 }

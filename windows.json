@@ -1,10 +1,10 @@
 {
-  "version": "0.5.10",
+  "version": "0.5.11",
   "releaseDate": "2026-12-28",
-  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.10/GClick-Desktop-0.5.10-Setup-x64.exe",
-  "sha256": "294e065dfb42a92024e3ff3f1abccc25bbad66483a21f90edb7bd4c53f794483",
-  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.10/GClick-Desktop-0.5.10-Portable-x64.zip",
-  "portableSha256": "d1b37b73c84eaeb90219d6c3413c86ca201d86a12c8e8a03da531813ebf35bc6",
-  "notes": "Giữ chuột trái trên số mục tiêu để kéo trực tiếp ở cửa sổ chính hoặc thanh nổi. Bấm ngắn để sửa thao tác. Có thể dời riêng đầu A hoặc B. Nếu đang chạy, hãy tạm dừng và mở khóa điểm trước khi kéo.",
-  "signature": "/PG9Uj5kw3RIWV7CmO4n/xTeDnwlIZ8AnxtFW1t0SEVjPWgrYC9LeyYc4BsOvULbNFv/7SOqLcPwLyPyOTXJEQ=="
+  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.11/GClick-Desktop-0.5.11-Setup-x64.exe",
+  "sha256": "eca8b72d441fcf2d4cf9fe4c1d584ca508bf55322e80e1c57ce565c787136af3",
+  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.11/GClick-Desktop-0.5.11-Portable-x64.zip",
+  "portableSha256": "42e6bd5c04ae0e848f0ca3b62d600de6b0d3bca19524c0a06772e01033199dcc",
+  "notes": "Kéo số mục tiêu tự do trên màn hình. Thả vào vùng nội dung của cửa sổ khác để GClick tự nhận diện và ghi nhớ cửa sổ mới cho riêng điểm đó. Các điểm còn lại vẫn bám cửa sổ của chúng. Click nền sẽ dừng nếu thiếu cửa sổ đích.",
+  "signature": "iKXkSzo/UkKt8PvdkPDZT+RNjhQNwsmfUdI08AnXufsCW+bHUMcwJq/joEqKznQ+66FM/VAqsT62xS0YpLmgPA=="
 }

@@ -1,9 +1,9 @@
 {
-  "version": "0.5.0",
+  "version": "0.5.1",
   "releaseDate": "2026-12-28",
-  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.0/GClick-Desktop-0.5.0-Setup-x64.exe",
-  "sha256": "4408743a326a2d837c2ee9a37aa1a1164d11676cf8b74e3ca446ec1e3077a325",
-  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.0/GClick-Desktop-0.5.0-Portable-x64.zip",
-  "portableSha256": "3bab2a8fc5ecf5259d2355338f820742eb63d115ddabf78224bfc677fbff2281",
-  "notes": "Chọn Chuột trực tiếp, Click nền hoặc Cảm ứng ảo trong Chế độ, đích và lịch. Click nền bám cửa sổ đang mở và không di chuyển con trỏ. Hãy kiểm tra tương thích rồi thử một vòng vì một số ứng dụng bỏ qua thông điệp chuột. Đã sửa lỗi lưu kiểm tra cập nhật lần đầu."
+  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.1/GClick-Desktop-0.5.1-Setup-x64.exe",
+  "sha256": "4692e9308fb72be485db332e0b459ee528f3f222c313c9163a483dc374240fbf",
+  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.1/GClick-Desktop-0.5.1-Portable-x64.zip",
+  "portableSha256": "ba097997141f64bae75bef2da9851da8437e2524e166cbe935b7185d6ec8dc30",
+  "notes": "Setup cho chọn hoặc duyệt thư mục khi cài mới, hiển thị dung lượng cần và còn trống, nhận diện vị trí cũ khi nâng cấp. Chọn khởi động cùng Windows, kiểm tra cập nhật nền mỗi 12 giờ khi ứng dụng mở và mở GClick sau khi cài. Bản Portable vẫn chạy từ thư mục giải nén."
 }

@@ -1,9 +1,10 @@
 {
-  "version": "0.5.8",
+  "version": "0.5.9",
   "releaseDate": "2026-12-28",
-  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.8/GClick-Desktop-0.5.8-Setup-x64.exe",
-  "sha256": "89865d003c6eca846e6ada4c20fa9852a08e02b99f03e37e854a4351f4abc5e1",
-  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.8/GClick-Desktop-0.5.8-Portable-x64.zip",
-  "portableSha256": "75bc208486799ba35e7fa33b17621a4cdaba7ef5dba7641fa85cbad765a5e117",
-  "notes": "Kịch bản mới mặc định không chiếm chuột, hiện mục tiêu và dùng điều kiện Kết hợp với 5 vòng. Trên thanh nổi, bấm + để thêm click trái rồi bấm số mục tiêu để đổi thao tác. Dùng mũi tên để quay lại danh sách, bấm bánh răng để chỉnh giới hạn hoặc chọn Không bao giờ dừng. Giao diện gọn hơn, hỗ trợ chạy Click nền khi ẩn vào khay."
+  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.9/GClick-Desktop-0.5.9-Setup-x64.exe",
+  "sha256": "025292b7a9737a20868ef18e18cb4a299ab17c450e9fabec01b54eb48045974b",
+  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.5.9/GClick-Desktop-0.5.9-Portable-x64.zip",
+  "portableSha256": "112ab2fdbee9a122346be5e0ce5fc803ab8bdfd5063a680d14d1e53e2d90a109",
+  "notes": "Từ 0.5.9, bấm Cập nhật ngay trên thông báo hoặc trong menu khay để GClick tự tải, xác minh, cài đặt và mở lại. Có thể chọn Để sau. Người dùng 0.5.8 trở về trước cần cài bản này một lần. Với Portable, giải nén vào thư mục cũ và giữ thư mục Data.",
+  "signature": "Y8BajEzhgOVQnDl/72b8sS4HmS33Ny9w8SC7Y9GxZILxkXKw7E05WVqBNnAI6LQfhuZVV8kSzkWPqsq8HPX89A=="
 }

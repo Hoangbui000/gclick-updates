@@ -1,5 +1,17 @@
 [
   {
+    "version": "0.9.1",
+    "buildNumber": 18,
+    "releaseDate": "2026-12-30",
+    "releaseNotes": [
+      "Chỉnh kích thước riêng từng điểm từ 32 đến 64 dp. Kéo viền để đổi cỡ hoặc chạm số để dùng thanh trượt. Kéo giữa điểm để di chuyển.",
+      "Giữ nguyên tâm chạm khi đổi cỡ. Lưu kích thước theo kịch bản, chọn Mặc định để dùng lại cỡ chung. Hai đầu đường vuốt dùng cùng kích thước."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.9.1/GClick-v0.9.1.apk",
+    "fileSize": "7.2 MB",
+    "sha256": "b5cfb0c00565199a70534ed14f2d4ece2508028fe1cc515e3ba66c332f8bcc8c"
+  },
+  {
     "version": "0.9.0",
     "buildNumber": 17,
     "releaseDate": "2026-12-28",

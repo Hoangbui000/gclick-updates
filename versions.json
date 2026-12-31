@@ -1,5 +1,18 @@
 [
   {
+    "version": "0.9.15",
+    "buildNumber": 32,
+    "releaseDate": "2027-01-01",
+    "releaseNotes": [
+      "Gửi báo lỗi ngay trong GClick và đính kèm ảnh màn hình nếu muốn.",
+      "Khi ghi nhanh, bạn có thể thao tác bình thường trên màn hình. Bấm Dừng để xem lại các điểm đã ghi.",
+      "Chạm vào mục tiêu để xóa, kể cả điểm cuối. Nút − chỉ ẩn khi hết điểm. Bấm + để thêm lại. Các điểm còn lại không nhấp nháy khi thêm hoặc xóa."
+    ],
+    "downloadUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/v0.9.15/GClick-v0.9.15.apk",
+    "fileSize": "7.3 MB",
+    "sha256": "258b1f4e827f6b864d1271d4f03c2cd9ace60ed3679348d079d6909218d5fd65"
+  },
+  {
     "version": "0.9.1",
     "buildNumber": 18,
     "releaseDate": "2026-12-30",

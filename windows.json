@@ -1,10 +1,10 @@
 {
-  "version": "0.7.1",
-  "releaseDate": "2026-12-30",
-  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.7.1/GClick-Desktop-0.7.1-Setup-x64.exe",
-  "sha256": "f3178ccd911972d0077be95e6ca67d5935294cd90359a954ac38003548514618",
-  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.7.1/GClick-Desktop-0.7.1-Portable-x64.zip",
-  "portableSha256": "8ec2062b7eff61e47b6e79e4d1939dc987c58dd9b02060d49b94a74ecc63ea55",
-  "notes": "Chỉnh kích thước từng mục tiêu bằng thanh trượt hoặc kéo viền, giữ nguyên tâm nhấp. Chọn Mặc định để dùng cỡ chung. Kích thước được lưu theo kịch bản. Sửa lỗi lặp thao tác khi khôi phục phiên chạy nền sau khi tạm dừng.",
-  "signature": "vh02QOdUomaNlYFjMYOGNnd0gDFMjXlUPqL59u5LScdLCmdMcuz2cfAUprxKmncwl6BOHstYXF+nlDj2XXrS1w=="
+  "version": "0.7.7",
+  "releaseDate": "2027-01-01",
+  "url": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.7.7/GClick-Desktop-0.7.7-Setup-x64.exe",
+  "sha256": "0137caecf61b5d1d02f35c727d095b19169b346146c4e8815a460e1d39d95786",
+  "portableUrl": "https://github.com/Hoangbui000/gclick-updates/releases/download/desktop-v0.7.7/GClick-Desktop-0.7.7-Portable-x64.zip",
+  "portableSha256": "71ba458556270de7230b5531521eedb8e4aec8a2d6fa67cdce67ffd96e0a0e32",
+  "notes": "Gửi báo lỗi ngay trong GClick, tùy chọn đính kèm ảnh và lịch sử đã lọc. Khi ghi nhanh, bạn có thể thao tác bình thường và xem các điểm sau khi bấm Dừng. Chọn từng mục tiêu để xóa, kể cả điểm cuối. Các điểm còn lại không nhấp nháy khi thêm hoặc xóa. Sửa lỗi đa chạm trên Windows.",
+  "signature": "C5lApgf+2Ypw6o2/TTZ2WTOqite5ITfZMzS0A0ZEvTPX7rxpXX4rbLhxwj1/bnPITqeUYFiC6GtkF8c7MX+kUA=="
 }
